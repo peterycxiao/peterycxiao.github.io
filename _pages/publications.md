@@ -30,4 +30,4 @@ My research publications focus on spherical designs, harmonic analysis, framelet
 - Zhuang, X., and Xiao, Y. "Denoising on Sphere via Large Spherical $t$-designs and Spherical Framelets." In *2023 International Conference on Sampling Theory and Applications (SampTA)*, 1-5, 2023. DOI: 10.1109/SampTA59647.2023.10301196
 - Chen, J., Xiao, Y., and Zhou, J. "Comprehensive Evaluation and Prediction Model of Sustainable Development." In *2015 Joint International Mechanical, Electronic and Information Technology Conference (JIMET-15)*, 565-569, 2015.
 
-Additional publications and updates are available via my [Google Scholar profile](https://scholar.google.com/citations?user=CTYKbqQAAAAJ&hl=en), [ORCID record](https://orcid.org/0000-0003-3844-0952), and [CV (PDF)](/assets/Curriculum%20Vitae_YuchenXiao.pdf).
+Additional publications and updates are available via my [Google Scholar profile](https://scholar.google.com/citations?user=CTYKbqQAAAAJ&hl=en) and [ORCID record](https://orcid.org/0000-0003-3844-0952).
