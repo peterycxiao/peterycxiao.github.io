@@ -12,6 +12,11 @@ I have been a postdoctoral researcher at City University of Hong Kong since Octo
 
 I received the Outstanding Research Thesis Award from City University of Hong Kong in 2025 and the CSCI Excellent Paper Award in 2024. My [teaching experience](/teaching/) includes learning theory, inverse problems, mathematical imaging, and foundational mathematics.
 
+## Recent Preprints
+
+- [Adaptive Spherical Framelet-TV Regularization on Nested Spherical Designs](https://arxiv.org/abs/2612.17168v1)
+- [Uniformly well-separated nested spherical designs](https://arxiv.org/abs/2612.15877v1)
+
 ## Links
 
 - [Download CV (PDF)](/assets/Curriculum%20Vitae_YuchenXiao.pdf) · [Read CV online](/cv/)

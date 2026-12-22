@@ -22,7 +22,8 @@ My research publications focus on spherical designs, harmonic analysis, framelet
 
 ## Preprints
 
-- Xiao, Y. "Adaptive Spherical Framelet-TV Regularization on Nested Spherical Designs." Preprint, 2026. In preparation for submission.
+- Neumayer, S., Xiao, Y., and Zhuang, X. "Adaptive Spherical Framelet-TV Regularization on Nested Spherical Designs." Submitted, 2026. [arXiv:2612.17168v1](https://arxiv.org/abs/2612.17168v1)
+- Xiao, Y., and Zhuang, X. "Uniformly well-separated nested spherical designs." Submitted, 2026. [arXiv:2612.15877v1](https://arxiv.org/abs/2612.15877v1)
 
 ## Conference Proceedings
 
